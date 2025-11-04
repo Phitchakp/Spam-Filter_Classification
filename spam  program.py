@@ -18,7 +18,7 @@ stop_words = set(stopwords.words('english'))
 
 # Load saved model and vectorizer
 model = joblib.load("Logistic spam model.pkl")
-vectorizer = joblib.load("vectorizer.pkl")  # 👈 Make sure you saved this earlier
+vectorizer = joblib.load("vectorizer.pkl") 
 
 # Save model and vectorizer
 joblib.dump(model, "Logistic spam model.pkl")
